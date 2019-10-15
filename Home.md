@@ -4,8 +4,11 @@
 # RESOURCES
 
 http://wiki.openwrt.org/doc/hardware/port.serial
+
 http://wiki.openwrt.org/doc/hardware/port.serial.cables
+
 https://www.youtube.com/watch?v=qqSLwK1DP8Q
+
 ftp://ftp.dlink.de/dir/dir-615/driver_software/
 
 
