@@ -50,30 +50,34 @@ use Arduino UNO as USB-to-Serial(TTL, 3.3V)-Converter
 hardware needed D-Link DIR615 (rev. H2) and Arduino UNO r3, 3 jumper cables and 3 pins, soldering tools
 
 on the DIR615, solder the pins:
+```
 3.3V DC
 GND
 TXD, and
 RXD
+```
 
 if the eth ports are 12 o'clock, they are the 4 small pinholes bottem-left, and form a horizontal line parallel to the memory chip); the pins are in the specified order, 3.3V has a small arrow below it printed on the PCB
 
 wire the following pins
+```
 Arduino::RESET --- Arduino::GND (to jumper the ATMEL)
 Arduino::RX<-0 --- DIR615::RXD
 Arduino::TX->1 --- DIR615::TXD
 Arduino::GND   --- DIR615::GND
-
+```
+```
 USB connection PC to Arduino UNO
-
+```
 on the PC install the arduino package, screen or minicom as well, then run e.g.
-$ sudo screen /dev/ttyACM0 57600
+```$ sudo screen /dev/ttyACM0 57600```
 in case turn off HW flow control, since CTS/RTS is not wired
 
 or a bit more sophisticated
-$ screen /dev/ttyACM0 57600,-parenb,-cstopb,cs8
+```$ screen /dev/ttyACM0 57600,-parenb,-cstopb,cs8```
 
 or connect via minicom, and configure it
-$ sudo minicom -c on -w -D /dev/ttyACM0
+```$ sudo minicom -c on -w -D /dev/ttyACM0```
 
 
 
